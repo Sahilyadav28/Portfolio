@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahil Yadav | Portfolio</title>
+  <meta name="description" content="Portfolio of Sahil Yadav - Full-Stack Developer, Computer Science Student, and Problem Solver." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkR4j8R2R9iQfK6T0A8Nf2R5D0w5yXc2KX0g=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="logo">Sahil<span>Yadav</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certificates" class="nav-link">Certificates</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero section" id="home">
+    <div class="container hero-container">
+      <div class="hero-text">
+        <p class="hero-tag">Aspiring Software Developer</p>
+        <h1>Sahil Yadav</h1>
+        <h2>Full-Stack Developer • CSE Student</h2>
+        <p class="hero-description">
+          I am a Computer Science student with a strong foundation in full-stack development,
+          problem-solving, and data structures & algorithms. I enjoy building responsive,
+          practical, and user-focused applications using modern web technologies.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="./Sahil_Yadav_CV.pdf" class="btn btn-secondary" download>Download CV</a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://www.linkedin.com/in/sahil-yadav28/" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+          <a href="https://github.com/Sahilyadav28" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+          <a href="mailto:sahilyadav282006@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="image-wrapper">
+          <img src="profile.jpg.jpeg" alt="Sahil Yadav Profile Photo" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2>About Me</h2>
+        <p>A brief introduction about my background and interests</p>
+      </div>
+
+      <div class="about-content card">
+        <p>
+          I am currently pursuing a Bachelor of Technology in Computer Science and Engineering
+          at Lovely Professional University. I am passionate about software development and have
+          a keen interest in full-stack web technologies, backend development, and algorithmic problem-solving.
+        </p>
+        <p>
+          My technical experience includes working with Java, JavaScript, React.js, Node.js,
+          Express.js, MongoDB, PostgreSQL, and core programming languages such as C, C++, and Python.
+          I enjoy building real-world projects that improve convenience, usability, and performance.
+        </p>
+        <p>
+          In addition to development, I actively strengthen my analytical skills through regular DSA practice
+          and have solved 250+ coding problems across LeetCode, GeeksforGeeks, and HackerRank.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <h2>Technical Skills</h2>
+        <p>Tools, languages, and frameworks I work with</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="card skill-card">
+          <h3>Programming Languages</h3>
+          <div class="icon-tags">
+            <span><i class="fa-solid fa-c"></i> C</span>
+            <span><i class="fa-solid fa-code"></i> C++</span>
+            <span><i class="fa-brands fa-java"></i> Java</span>
+            <span><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span><i class="fa-brands fa-python"></i> Python</span>
+          </div>
+        </div>
+
+        <div class="card skill-card">
+          <h3>Frontend</h3>
+          <div class="icon-tags">
+            <span><i class="fa-brands fa-react"></i> React.js</span>
+            <span><i class="fa-brands fa-html5"></i> HTML5</span>
+            <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+            <span><i class="fa-solid fa-wind"></i> Tailwind CSS</span>
+            <span><i class="fa-solid fa-mobile-screen"></i> Responsive Design</span>
+          </div>
+        </div>
+
+        <div class="card skill-card">
+          <h3>Backend</h3>
+          <div class="icon-tags">
+            <span><i class="fa-brands fa-node-js"></i> Node.js</span>
+            <span><i class="fa-solid fa-server"></i> Express.js</span>
+            <span><i class="fa-solid fa-plug"></i> REST APIs</span>
+          </div>
+        </div>
+
+        <div class="card skill-card">
+          <h3>Databases</h3>
+          <div class="icon-tags">
+            <span><i class="fa-solid fa-database"></i> MongoDB</span>
+            <span><i class="fa-solid fa-database"></i> PostgreSQL</span>
+            <span><i class="fa-solid fa-database"></i> MySQL</span>
+          </div>
+        </div>
+
+        <div class="card skill-card">
+          <h3>Core Strengths</h3>
+          <div class="icon-tags">
+            <span><i class="fa-solid fa-layer-group"></i> Full-Stack Development</span>
+            <span><i class="fa-solid fa-code-branch"></i> DSA</span>
+            <span><i class="fa-solid fa-terminal"></i> Scripting</span>
+            <span><i class="fa-solid fa-lightbulb"></i> Problem Solving</span>
+          </div>
+        </div>
+
+        <div class="card skill-card">
+          <h3>Soft Skills</h3>
+          <div class="icon-tags">
+            <span><i class="fa-solid fa-comments"></i> Communication</span>
+            <span><i class="fa-solid fa-people-group"></i> Team Player</span>
+            <span><i class="fa-solid fa-list-check"></i> Multitasking</span>
+            <span><i class="fa-solid fa-arrows-rotate"></i> Adaptability</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <h2>Projects</h2>
+        <p>Selected projects demonstrating my development experience</p>
+      </div>
+
+      <div class="project-grid">
+        <div class="card project-card project-payment">
+          <div class="project-overlay"></div>
+          <div class="project-content">
+            <div class="project-top">
+              <h3>Recharge & Bill Payment Platform</h3>
+              <span class="project-date">Apr 2025</span>
+            </div>
+            <p class="tech-stack">PHP • MySQL • Bootstrap • HTML • CSS • JavaScript • MIT App Inventor</p>
+            <p>
+              Developed a full-stack digital payment platform to simplify mobile recharge,
+              DTH recharge, and bill payment services with a secure and intuitive interface.
+            </p>
+            <ul>
+              <li>Designed a responsive frontend using HTML, CSS, JavaScript, and Bootstrap.</li>
+              <li>Implemented backend functionality in PHP with MySQL for data management.</li>
+              <li>Integrated APIs for real-time payment and recharge processing.</li>
+              <li>Built a companion Android application using MIT App Inventor.</li>
+              <li>Enhanced platform accessibility through multi-device support.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card project-card project-reminder">
+          <div class="project-overlay"></div>
+          <div class="project-content">
+            <div class="project-top">
+              <h3>Event Reminder System</h3>
+              <span class="project-date">Jul 2025</span>
+            </div>
+            <p class="tech-stack">Java • Collections Framework • LocalDateTime API</p>
+            <p>
+              Built a console-based reminder application that allows users to schedule events
+              and receive automated notifications at the correct time.
+            </p>
+            <ul>
+              <li>Developed the full application logic using Java.</li>
+              <li>Utilized Collections Framework for dynamic event storage and management.</li>
+              <li>Applied LocalDateTime API for accurate scheduling and comparisons.</li>
+              <li>Handled user input through Scanner-based interaction.</li>
+              <li>Delivered a lightweight and efficient utility for personal event tracking.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates -->
+  <section class="certificates section" id="certificates">
+    <div class="container">
+      <div class="section-header">
+        <h2>Certifications</h2>
+        <p>Professional learning and completed certifications</p>
+      </div>
+
+      <div class="card certificate-list">
+        <div class="certificate-item">
+          <h3>Data Structure and Algorithm using Java Programming</h3>
+          <p>Cipher Schools • Jul 2025</p>
+        </div>
+        <div class="certificate-item">
+          <h3>Cloud Computing</h3>
+          <p>NPTEL • Apr 2025</p>
+        </div>
+        <div class="certificate-item">
+          <h3>The Bits and Bytes of Computer Networking</h3>
+          <p>Coursera • Sep 2024</p>
+        </div>
+        <div class="certificate-item">
+          <h3>JavaScript Algorithms and Data Structure</h3>
+          <p>FreeCodeCamp • Oct 2023</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section class="achievements section" id="achievements">
+    <div class="container">
+      <div class="section-header">
+        <h2>Achievements</h2>
+        <p>Academic and technical accomplishments</p>
+      </div>
+
+      <div class="achievement-grid">
+        <div class="card achievement-card">
+          <h3>250+ DSA Problems Solved</h3>
+          <p>
+            Solved more than 250 Data Structures and Algorithms problems across platforms
+            including LeetCode, GeeksforGeeks, and HackerRank.
+          </p>
+        </div>
+        <div class="card achievement-card">
+          <h3>6+ Verified Skill Badges</h3>
+          <p>
+            Earned 6+ skill badges demonstrating verified proficiency in areas such as C,
+            Python, and C++.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="education section" id="education">
+    <div class="container">
+      <div class="section-header">
+        <h2>Education</h2>
+        <p>My academic qualifications</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item card">
+          <h3>Lovely Professional University, Punjab, India</h3>
+          <p><strong>Bachelor of Technology - Computer Science and Engineering</strong></p>
+          <p>CGPA: 7.1</p>
+          <span>August 2023 - Present</span>
+        </div>
+
+        <div class="timeline-item card">
+          <h3>Lucent International School, Dehradun, Uttarakhand</h3>
+          <p><strong>Intermediate</strong></p>
+          <p>Percentage: 63%</p>
+          <span>April 2022 - March 2023</span>
+        </div>
+
+        <div class="timeline-item card">
+          <h3>Vadanta International School, Jaipur, Rajasthan</h3>
+          <p><strong>Matriculation</strong></p>
+          <p>Percentage: 91%</p>
+          <span>April 2020 - March 2021</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2>Contact Me</h2>
+        <p>I am open to opportunities, collaborations, and professional connections</p>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="card contact-card">
+          <h3>Get in Touch</h3>
+          <p><strong>Email:</strong> <a href="mailto:sahilyadav282006@gmail.com">sahilyadav282006@gmail.com</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+916350187198">+91-6350187198</a></p>
+          <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/sahil-yadav28/" target="_blank">linkedin.com/in/sahil-yadav28</a></p>
+          <p><strong>GitHub:</strong> <a href="https://github.com/Sahilyadav28" target="_blank">github.com/Sahilyadav28</a></p>
+        </div>
+
+        <form class="card contact-form" id="contactForm">
+          <input type="text" id="name" placeholder="Your Name" required />
+          <input type="email" id="email" placeholder="Your Email" required />
+          <textarea id="message" rows="6" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-message" id="formMessage"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 Sahil Yadav. All Rights Reserved.</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/sahil-yadav28/" target="_blank">LinkedIn</a>
+        <a href="https://github.com/Sahilyadav28" target="_blank">GitHub</a>
+        <a href="mailto:sahilyadav282006@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
